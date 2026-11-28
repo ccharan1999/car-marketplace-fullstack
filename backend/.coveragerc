@@ -1,0 +1,14 @@
+[run]
+source = .
+omit =
+    .venv/*
+    */migrations/*
+    */tests/*
+    config/asgi.py
+    config/wsgi.py
+    manage.py
+    conftest.py
+
+[report]
+show_missing = True
+skip_covered = True

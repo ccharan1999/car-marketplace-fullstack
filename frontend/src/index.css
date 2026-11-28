@@ -1,0 +1,27 @@
+@import 'tailwindcss';
+
+/* Design tokens from the approved home-page screenshot (docs/spec.md §11). */
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+
+  --color-page: #f8fafc; /* slate-50 page background */
+  --color-header: #e0f2fe; /* sky-100 header */
+  --color-ink: #0f172a; /* slate-900 primary dark: buttons, prices */
+  --color-hero-from: #0f172a;
+  --color-hero-to: #1d4ed8; /* blue-700 */
+  --color-hero-accent: #bfdbfe; /* blue-200 second headline line */
+
+  --container-content: 1120px;
+}
+
+@layer base {
+  html {
+    @apply bg-page text-ink antialiased;
+  }
+  body {
+    @apply min-h-screen font-sans;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-blue-600;
+  }
+}
